@@ -12,8 +12,8 @@ Problem Solver: 기술을 도구로 비즈니스 가치를 창출하는 역량
 Category	Stack	Status
 Languages	Java, JavaScript → Python	🟡 Learning
 Frameworks	Spring Boot, React → FastAPI, LangChain	🟡 Learning
-Databases	MySQL, PostgreSQL → ChromaDB, Pinecone	🟢 Familiar
-AI/LLM	OpenAI API, Prompt Engineering	🟢 Familiar
+Databases	MySQL, PostgreSQL → ChromaDB, Pinecone	🟡 Learning
+AI/LLM	OpenAI API, Prompt Engineering	🟡 Learning
 
 📅 Learning Roadmap (2026)
 [ ] Step 1: Python & AI Basics
